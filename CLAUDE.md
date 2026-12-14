@@ -31,7 +31,7 @@ Wersja `index.html` w repozytorium (tytuł „Anglistycznie Premium”) jest źr
 - W opisie każdego PR, który zmienia `supabase/`, napisz wprost: „Po scaleniu: uruchom schema.sql / wdroż funkcję ai”.
 
 ## Backend: Supabase
-- Projekt: `https://fwudxfobvccoerjmwezp.supabase.co`. Klucz **publishable** (`sb_publishable_…`) jest w `aplikacja/index.html` w `window.CONFIG`. Jest publiczny z założenia, więc może być w repozytorium.
+- Projekt: `https://pnhkruwjcbdbilnqhvkk.supabase.co`. Konto Supabase Angeliki (organizacja „angwiktorska's Org”, plan Free), od 14.12.2026. Poprzedni projekt `fwudxfobvccoerjmwezp` na koncie Emila został usunięty razem z danymi. Klucz **publishable** (`sb_publishable_…`) jest w `aplikacja/index.html` w `window.CONFIG`. Jest publiczny z założenia, więc może być w repozytorium.
 - **Żadnych tajnych kluczy w repozytorium.** `ANTHROPIC_API_KEY` siedzi tylko w Supabase → Edge Functions → Secrets.
 - Bezpieczeństwo: wszystkie tabele mają RLS bez polityk i `revoke all` dla anon/authenticated. Dostęp idzie **wyłącznie przez funkcje RPC `security definer`** (`set search_path = public`).
   - Nauczyciel: konto Supabase Auth (e-mail i hasło). `claim_teacher()`: pierwsze konto zostaje nauczycielem. Funkcje `t_*` wołają `_need_teacher()`.
@@ -64,7 +64,7 @@ Wersja `index.html` w repozytorium (tytuł „Anglistycznie Premium”) jest źr
 - Routing przez `location.hash` (`#nauczyciel`, `#kartkowka-<uuid>`, na stronie `#blog`, `#wpis-<slug>` itd.).
 
 ## Domena i DNS
-- `anglistycznie.pl` kupiona w **seohost.pl** (rejestrujący: Emil Wiktorski), ważna do 11.11.2027. Zmiany DNS robi Emil na swoim koncie seohost. Projekt Supabase też prowadzi Emil, więc zmiany z folderu `supabase/` wkleja on albo Angelika, jeśli ma dostęp.
+- `anglistycznie.pl` kupiona w **seohost.pl** (rejestrujący: Emil Wiktorski), ważna do 11.11.2027. Zmiany DNS robi Emil na swoim koncie seohost. Projekt Supabase jest na koncie Angeliki, więc zmiany z folderu `supabase/` wkleja Angelika.
 - Delegacja: `dns1.microhost.pl`, `dns2.microhost.pl`. Strefa DNS w panelu seohost → DNS:
   - A `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (GitHub Pages),
   - CNAME `www` → `angwiktorska.github.io`,
