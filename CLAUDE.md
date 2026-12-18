@@ -17,6 +17,7 @@ index.html             strona (jeden plik; treści na górze w window.STRONA, O_
 img/                   logo.png, logo-jasne.png, farm-animals.jpg (+ okładki dodawane przez właścicieli)
 materialy/             darmowe PDF-y (linkowane z MATERIALY[].plik)
 aplikacja/index.html   aplikacja (jeden plik, vanilla JS, bez kroku budowania)
+fiszki-gabi/index.html fiszki „Gabi's Word Bank” tylko dla uczennicy Gabi (samodzielna strona, postęp w localStorage, noindex, NIE linkować z menu)
 CNAME                  "anglistycznie.pl" – NIE USUWAĆ (własna domena GitHub Pages)
 supabase/schema.sql    cała baza: tabele + funkcje RPC (idempotentny skrypt)
 supabase/ai-function.ts  Supabase Edge Function "ai" (Deno)
